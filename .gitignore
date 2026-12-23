@@ -1,0 +1,8 @@
+__pycache__/
+models/
+voices/
+cache/
+.superpowers/
+*.pyc
+Code/ros/config/
+logs/
